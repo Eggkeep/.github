@@ -2,7 +2,7 @@
 
 <!-- The goal and the behaviour it achieves, in one or two sentences. This body becomes the squash commit message. -->
 
-Implements LinuxHello/linux-hello#
+Implements Eggkeep/eggkeep#
 
 ## Process mapping
 
